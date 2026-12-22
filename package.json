@@ -1,0 +1,16 @@
+{
+  "name": "hukm-qalbi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Hukm Qalbi — Creative Organization static website served via Express.",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "build": "node --check server.js && node --check assets/main.js",
+    "lint": "node --check server.js && node --check assets/main.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
